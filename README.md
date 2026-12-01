@@ -1,5 +1,6 @@
-## Hi there 👋
+## Warcop
 
+Am I a Solutions Architect or a Problems Demolitionist. Yes. 
 <!--
 **Warcop/Warcop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
